@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">On Device AI</string>
+    <string name="take_picture">Take picture</string>
+    <string name="photo_placeholder">Tap the camera button to take a picture</string>
+    <string name="captured_photo">Captured photo</string>
+    <string name="description_failed">Couldn\'t describe this picture</string>
+    <string name="analyzing_title">Analyzing your photo…</string>
+    <string name="analyzing_subtitle">Gemini Nano is writing a description on this device</string>
+    <string name="model_downloading">Gemini Nano is still downloading. Try again in a few minutes.</string>
+    <string name="description_label">AI description</string>
+    <string name="choose_folder">Choose folder</string>
+    <string name="folder_set">Folder set</string>
+    <string name="save_saving">Saving…</string>
+    <string name="save_on_device">Saved on device. Choose a folder to export the doc.</string>
+    <string name="save_to_folder">Saved to your folder</string>
+    <string name="save_failed">Couldn\'t save this photo</string>
+    <string name="mark_failed">Mark description as wrong</string>
+    <string name="mark_passed">Mark description as correct</string>
+    <string name="verdict_passed">Marked as passed</string>
+    <string name="verdict_failed">Marked as failed</string>
+</resources>
